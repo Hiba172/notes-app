@@ -7,7 +7,7 @@ app = Flask(__name__)
 
 PAGE = """
 <!doctype html>
-<title>Student Notes</title>
+<title>Broken</title>
 <h1>Student Notes</h1>
 <form method="post" action="/add">
   <input id="note" name="note" required>
